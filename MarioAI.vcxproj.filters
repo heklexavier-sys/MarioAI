@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\game">
+      <UniqueIdentifier>{5e4b818a-89ff-4fe7-b1c1-0f37a50831d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\game\level_maps">
+      <UniqueIdentifier>{d986bb55-82ed-42f6-a5b9-02a897f8e587}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="enemies.c">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="gameState.h">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="items.c">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="main.c">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="mario.c">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="rendering.c">
+      <Filter>Source Files\game</Filter>
+    </ClCompile>
+    <ClCompile Include="aiMain.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="game.h">
+      <Filter>Source Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="prototypes.h">
+      <Filter>Source Files\game</Filter>
+    </ClInclude>
+    <ClInclude Include="aiStructs.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="textures\enemies\goomba1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\enemies\koopa1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\items\flower.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\items\mushroom.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\fireball_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\fire_mario_running_left_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\fire_mario_running_right_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\fire_mario_standing.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\mario_running_left_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\mario_running_right_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\standing_mario.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\super_mario_running_left_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\super_mario_running_right_1.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\mario\super_mario_standing.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\block.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\bricks.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\pipe_bottom_left.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\pipe_bottom_right.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\pipe_top_left.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\pipe_top_right.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\q_block.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\tile_floor.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\used_q.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\flagPole.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="textures\tiles\flag.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
