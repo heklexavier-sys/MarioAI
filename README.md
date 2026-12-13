@@ -19,3 +19,21 @@ The actual repopulation is done with a lot of randomness, fist the program choos
 There is a chance of a mutation, it is a number that I will likely be changing quite a bit in the future so optimize the AI's learning, but it is currently a 1 in 15 chance for mutation. The mutation will then randomly generated to be between another changing number, but it is currently between 0.7 and 1.4, which is then applied to the weight as a multiplier.
 A thing to note is how I have to had to change the mutation rate. It was originally mutating only 1 in 20 times, and the mutation strength was 0.9 to 1.1, and the network's weights ended up being all the same, and the learning rate repeatedly plateaued.
 The AIs runs entirely on RAM, but after a generation is completed, I put it into stable storage, each folder has 32 of them, the population size, and the folders are put in a bigger folder that houses each generation that was run that time (the program automatically makes and runs a new generation)
+All weight sets are stored as binary, in a file with the .myAI extension. Each file has a byte signature (20110202 in an int) so that the program can recognize compatible files.
+
+## Game specification
+The game is just supposed to be an exact clone of the original super Mario for NES.
+The major modifications would be the reduced frame rate (30fps instead of 60fps), the missing levels (I have only put in the first one so far) and the lack of animations.
+I did my best with the magic numbers, which Super Mario seems to have lots of, and I think I got them right.
+All graphics were rendered with RAYLIB, an abstraction of OpenGL.
+All enemies are stored in and array, and all powerups are stored in an array called "items".
+Now, the start positions of the enemies, and the template for the map is all made in a header file called "map1_1.h".
+The map is stored as a large two dimensional array, and because it was awful to work with I used generative AI to populate it, and the enemy start positions.
+#### This project uses generative AI for part of it's code
+I am not proud of it, and have since looked into alternative ways to render/store the map, and will be working to do the thing myself, so that I am not reliant on AI for my code.
+As for rendering 32 of the same game at once, I put all values the game has in a struct called gameState, and I gave an array of them for each active game.
+
+## How to use the program
+First thing that will pop up is the terminal screen, asking for the folder to use for the AI
+If you want to load a previous set of weights, give the file path to the FOLDER containing the 32 weight sets, NOT the file of the weight set itself. You are also not supposed to change the name of the files themselves, as the program will not then recognize them. 
+To create a brand new set of weights for each AI, just hit enter without typing a file path, and new weights will automatically be generated.
